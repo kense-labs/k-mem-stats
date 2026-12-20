@@ -1,6 +1,6 @@
 # k-mem-stats
 
-K1020 · 分配轨迹汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1020 · 分配轨迹汇总 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 分配轨迹汇总器，按事件序列统计累计分配、当前存活、峰值字节并检测下溢/超额释放。
 
@@ -11,7 +11,7 @@ K1020 · 分配轨迹汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import mem_stats;`：
 
 ```sh
-k add kense-labs/k-mem-stats --version "^0.1.0"
+k add kense-labs/k-mem-stats --version "^0.1.1"
 k lock
 k audit
 ```
