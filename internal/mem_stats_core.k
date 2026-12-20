@@ -1,4 +1,4 @@
-namespace core;
+namespace mem_stats_core;
 
 import std;
 

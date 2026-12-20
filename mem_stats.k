@@ -1,7 +1,7 @@
 namespace mem_stats;
 
 import std;
-import .internal.core;
+import .internal.mem_stats_core;
 
 struct AllocSummary {
     ok:          bool = false,
@@ -32,7 +32,7 @@ fn sum_allocations(deltas: const i64[:]) -> AllocSummary {
         if delta == 0 {
             return AllocSummary { ok: false, rc: 1, .. };
         }
-        if !core::is_valid_step(live, delta) {
+        if !mem_stats_core::is_valid_step(live, delta) {
             return AllocSummary { ok: false, rc: 2, .. };
         }
         if delta > 0 {
