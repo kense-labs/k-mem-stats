@@ -14,5 +14,8 @@ fn main() {
     let empty: i64[0] = [];
     let e = mem_stats::sum_allocations(empty[..]);
     assert(!e.ok && e.rc == 1);
+    let z = [10, 0, 5];
+    let ez = mem_stats::sum_allocations(z[..]);
+    assert(!ez.ok && ez.rc == 1);
     print("E2E OK");
 }
