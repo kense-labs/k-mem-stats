@@ -1,0 +1,8 @@
+{
+  "scope": "分配轨迹汇总器，按事件序列统计累计分配、当前存活、峰值字节并检测下溢/超额释放。",
+  "domain": "4 步分配与释放事件序列组合共 64 组轨迹汇总与峰值校验。",
+  "mutant": [
+    "        if live > peak { peak = live; }",
+    "        if delta > peak { peak = delta; }"
+  ]
+}
