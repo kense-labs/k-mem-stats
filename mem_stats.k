@@ -12,14 +12,14 @@ struct AllocSummary {
     peak_bytes:  i64  = 0,
 }
 
-fn stats_diagnostic(rc: i64) -> const u8[:] {
+inline fn stats_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty trace or zero-byte event"; }
     return "free exceeds live allocation balance";
 }
 
 // positive delta = alloc, negative delta = free
-fn sum_allocations(deltas: const i64[:]) -> AllocSummary {
+inline fn sum_allocations(deltas: const i64[:]) -> AllocSummary {
     if deltas.len == 0 {
         return AllocSummary { ok: false, rc: 1, .. };
     }
